@@ -59,7 +59,10 @@ namespace UnityGameFramework.Runtime
             }
             set
             {
-                m_AudioSource.time = value;
+                if (m_AudioSource.resource)
+                {
+                    m_AudioSource.time = value;
+                }
             }
         }
 

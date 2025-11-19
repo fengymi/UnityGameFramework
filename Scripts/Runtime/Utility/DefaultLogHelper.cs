@@ -20,6 +20,9 @@ namespace UnityGameFramework.Runtime
         /// </summary>
         /// <param name="level">日志等级。</param>
         /// <param name="message">日志内容。</param>
+        #if UNITY_2021_2_OR_NEWER
+        [HideInCallstack]
+        #endif 
         public void Log(GameFrameworkLogLevel level, object message)
         {
             switch (level)
